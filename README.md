@@ -7,10 +7,18 @@ matches the look and size of the built-in macOS desktop widgets.
 It's a single Swift file compiled with `swiftc` (no Xcode project), so it builds
 in a couple of seconds and has no dependencies beyond the Command Line Tools.
 
-<p align="center">
-  <img src="docs/screenshot.png" alt="Vitals widget on the macOS desktop" width="360"><br>
-  <sub><i>Vitals on the desktop — CPU / GPU rings with SoC die temps, live sparklines, and RAM &amp; SSD bars. Click to expand for full numbers and every temp sensor.</i></sub>
-</p>
+<table align="center">
+  <tr>
+    <td align="center"><b>Compact</b></td>
+    <td align="center"><b>Expanded</b> — click anywhere to toggle</td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="docs/screenshot.png" alt="Vitals widget, compact" width="300"></td>
+    <td valign="top"><img src="docs/screenshot-expanded.png" alt="Vitals widget, expanded detail view" width="300"></td>
+  </tr>
+</table>
+
+<p align="center"><sub><i>CPU / GPU rings with SoC die temps, live sparklines, and RAM &amp; SSD bars. Click to expand for full load numbers, every temperature sensor, and memory/disk detail.</i></sub></p>
 
 ---
 
