@@ -7,17 +7,10 @@ matches the look and size of the built-in macOS desktop widgets.
 It's a single Swift file compiled with `swiftc` (no Xcode project), so it builds
 in a couple of seconds and has no dependencies beyond the Command Line Tools.
 
-```
-┌────────────────────┐
-│   ◔ 30%    ◔ 33%    │   rings: usage %, temp inside, color-coded
-│    56°      58°     │
-│    CPU      GPU     │
-│   ▁▂▅▇▃    ▁▁▂▁▁    │   live sparkline history under each ring
-│ RAM  ███████░ 14/39 │   bars: used fraction, GB detail
-│ SSD  █░░░░░░ 914 fr │
-└────────────────────┘
-      (click to expand → full numeric + all temp sensors)
-```
+<p align="center">
+  <img src="docs/screenshot.png" alt="Vitals widget on the macOS desktop" width="360"><br>
+  <sub><i>Vitals on the desktop — CPU / GPU rings with SoC die temps, live sparklines, and RAM &amp; SSD bars. Click to expand for full numbers and every temp sensor.</i></sub>
+</p>
 
 ---
 
